@@ -5,9 +5,9 @@
 
 export const site = {
   name: "Nikhil Sonawane",
-  title: "Nikhil Sonawane · B2B marketing leader",
+  title: "Nikhil Sonawane · B2B brand and growth leader",
   description:
-    "Marketing and Brand Strategy Lead running marketing for four B2B technology brands. I launch and relaunch technology brands end to end.",
+    "B2B brand and growth leader. I take technology brands to market: positioning, launch, go-to-market and the audience behind the pipeline. Currently leading four brands in the Ziff Davis group.",
   titleSuffix: " · Nikhil Sonawane",
   linkedin: "https://www.linkedin.com/in/nikhil-sonawane-91857b196/",
   copyright: "© 2026 Nikhil Sonawane",
@@ -27,40 +27,40 @@ export type WorkItem = { title: string; meta: string; slug?: string };
 export const home = {
   hero: {
     kicker: "Est. 2016 · Pune, India",
-    headline: "I launch and relaunch B2B technology brands.",
+    headline: "I build B2B technology brands and take them to market.",
     credentials: [
       "Marketing and Brand Strategy Lead, Ziff Davis group",
       "Editor-in-Chief, ReadITQuik",
       "Previously TechDogs, Ondot Media",
     ],
     brandTypes: ["SaaS help desk", "Premium events", "Enterprise tech media", "Performance marketing"],
-    footnote: "Ten years in marketing, media and content.",
+    footnote: "Ten years building brands and the audiences they sell to.",
   },
   figures: [
-    { value: "4", label: "B2B technology brands, one marketing lead" },
+    { value: "4", label: "B2B technology brands led at once" },
     { value: "100K+", label: "YouTube subscribers built at TechDogs" },
-    { value: "10", label: "years across marketing, media and content" },
+    { value: "10", label: "years building brands and audiences" },
   ] as Figure[],
   whatIDo: {
-    heading: "What I do",
+    heading: "Where I move the needle",
     items: [
       {
         title: "Launch.",
-        text: "Brand, proposition, go-to-market plan and website for a business that has none of them yet.",
+        text: "Positioning, brand, go-to-market plan and website for a business entering its market for the first time.",
       },
       {
         title: "Relaunch.",
-        text: "Rebrands, site rebuilds and lifecycle redesigns for brands that have outgrown their first version.",
+        text: "Repositioning, rebrands, site rebuilds and lifecycle redesigns for brands that have outgrown their first version.",
       },
       {
-        title: "Build the audience.",
-        text: "Earned media, SEO and AEO, customer advocacy and editorial that give sales something to sell with.",
+        title: "Build demand.",
+        text: "Earned media, SEO and AEO, customer advocacy and content that build the audience sales sells to.",
       },
     ],
   },
   featured: {
     heading: "Featured work",
-    intro: "Three projects, three kinds of brand: an events launch, a media relaunch and a video channel.",
+    intro: "Three brands, three growth problems: a launch from zero, a repositioning and an audience at scale.",
     items: [
       { title: "Summit Key", meta: "Events · Brand and go-to-market", slug: "summit-key" },
       { title: "ReadITQuik", meta: "Media · Relaunch, Editor-in-Chief", slug: "readitquik" },
@@ -69,22 +69,22 @@ export const home = {
     link: { label: "All work", href: "/work/" },
   },
   editor: {
-    heading: "Why an editor runs marketing",
-    statement: "Find the story. Keep the facts straight. Ship on deadline.",
-    text: "I spent four years in B2B tech media as a journalist, a media seller and a podcast host. I still run marketing the way a newsroom runs a front page.",
+    heading: "Why buyers listen",
+    statement: "I know how technology buyers decide, because I spent four years in the room with them.",
+    text: "As a journalist, a media seller and a podcast host in B2B tech media, I heard what buyers worry about and watched what made them act. Every brand I build starts from that.",
     link: { label: "More about me", href: "/about/" },
   },
-  cta: { heading: "Hiring a marketing leader?", link: { label: "Say hello", href: "/contact/" } } as Cta,
+  cta: { heading: "Need someone to take your brand to market?", link: { label: "Let's talk", href: "/contact/" } } as Cta,
 };
 
 export const work = {
   title: "Work",
-  headline: "The work.",
+  headline: "Brands built from the brief up.",
   intro:
-    "Ten years, one thread: building brands and the audiences they sell to. The first four are the brands I run today. The rest are the roles that got me here.",
+    "Ten years, one thread: building brands and the audiences they sell to. The first four are the brands I lead today. The rest are the roles that built the playbook.",
   current: {
-    heading: "Brands I run (2026 to present)",
-    intro: "Four B2B technology brands: brand, go-to-market, content, SEO and PR, from first brief to launch.",
+    heading: "Brands I lead (2026 to present)",
+    intro: "Four B2B technology brands. I own positioning, go-to-market, content, SEO and PR, from first brief to launch.",
     items: [
       { title: "Summit Key", meta: "Events · Brand and go-to-market", slug: "summit-key" },
       { title: "Spiceworks Cloud Help Desk", meta: "SaaS · Earned media and lifecycle", slug: "spiceworks-cloud-help-desk" },
@@ -94,7 +94,7 @@ export const work = {
   },
   earlier: {
     heading: "Earlier work (2016 to 2026)",
-    intro: "Four years in B2B tech media, and the writing and marketing roles before that.",
+    intro: "Four years in B2B tech media on the editorial and sales side, and the content and marketing roles before that.",
     items: [
       { title: "TechDogs", meta: "Media · Interview series, new division", slug: "techdogs" },
       { title: "Ondot Media", meta: "Journalism, then media sales", slug: "ondot-media" },
@@ -103,7 +103,7 @@ export const work = {
       { title: "Votre Bespoke", meta: "Marketing, content and social · 2016 to 2020" },
     ] as WorkItem[],
   },
-  cta: { heading: "Want the story behind one of these?", link: { label: "Get in touch", href: "/contact/" } } as Cta,
+  cta: { heading: "Want the strategy behind one of these?", link: { label: "Let's talk", href: "/contact/" } } as Cta,
 };
 
 export type CaseStudy = {
@@ -123,12 +123,12 @@ export type CaseStudy = {
 /** Labels and links shared by every case study page. */
 export const caseStudyLabels = {
   back: "All work",
-  situation: "The situation",
-  myRole: "My role",
-  whatIDid: "What I did",
-  result: "The result",
-  tookFromIt: "What I took from it",
-  status: "Status",
+  situation: "The challenge",
+  myRole: "My remit",
+  whatIDid: "The strategy",
+  result: "The impact",
+  tookFromIt: "The edge it gave me",
+  status: "Where it stands",
   getInTouch: { label: "Get in touch", href: "/contact/" },
   next: "Next:",
 };
@@ -138,29 +138,29 @@ export const caseStudies: CaseStudy[] = [
   {
     slug: "summit-key",
     brand: "Summit Key",
-    headline: "Launching a B2B events brand from zero",
+    headline: "Taking a premium B2B events brand from zero to market",
     role: "Marketing and Brand Strategy Lead",
     years: "2026 to present",
     situation:
-      "A new premium B2B technology events business needed a brand, a proposition and a route to market. It had no website and no marketing function.",
+      "A new premium B2B technology events business had to win attention in its market. It had no brand, no proposition, no website and no marketing function.",
     myRole: "The entire marketing function. No designer, no developer, one external design vendor.",
     whatIDid: [
-      "Built the brand and the proposition.",
+      "Positioned the business and built the brand and proposition around it.",
       "Wrote the go-to-market and launch plan.",
       "Wrote every page of the website and ran the build with the design vendor.",
-      "Set the SEO, AEO and GEO strategy: keywords, topic clusters and the content plan behind them.",
-      "Set up martech, cleared compliance for go-live, and took decisions to leadership as short decision decks.",
+      "Set the search strategy across SEO, AEO and GEO: keywords, topic clusters and the content plan behind them.",
+      "Set up martech, cleared compliance for go-live, and kept leadership moving with short decision decks.",
     ],
     status: "In progress.",
   },
   {
     slug: "spiceworks-cloud-help-desk",
     brand: "Spiceworks Cloud Help Desk",
-    headline: "Earning attention for a help desk product",
+    headline: "Building third-party proof for a help desk product",
     role: "Marketing lead",
     years: "2026 to present",
     situation:
-      "Spiceworks Cloud Help Desk is help desk software with free and Premium tiers. My brief: build third-party proof for the product and improve the journey from sign-up to regular use.",
+      "Spiceworks Cloud Help Desk is help desk software with free and Premium tiers. The challenge: make buyers trust it before they try it, then turn sign-ups into regular users.",
     myRole: "Marketing lead, working with the product team.",
     whatIDid: [
       "Earned media: a programme of editorial reviews, contributed bylines, expert Q&As and podcast guest pitches for product leaders.",
@@ -173,28 +173,28 @@ export const caseStudies: CaseStudy[] = [
   {
     slug: "readitquik",
     brand: "ReadITQuik",
-    headline: "Relaunching an enterprise tech publication",
+    headline: "Repositioning an enterprise tech publication for executive readers",
     role: "Editor-in-Chief",
     years: "2026 to present",
     situation:
-      "ReadITQuik covers enterprise tech, cybersecurity, AI, FinTech, MarTech and HR tech for executive readers. It needed a new identity and a new site.",
+      "ReadITQuik covers enterprise tech, cybersecurity, AI, FinTech, MarTech and HR tech for executive readers. It needed a new identity and a new site to compete for that audience.",
     myRole: "Editor-in-Chief. I led the relaunch and I run the editorial operation.",
     whatIDid: [
       "Led the brand refresh and the website relaunch, including the site migration.",
-      "Rebuilt the publication around three lines: News, Featured Articles and Thought Leadership.",
+      "Repositioned the publication around three lines: News, Featured Articles and Thought Leadership.",
       "Opened the publication to contributed bylines and Q&As from senior practitioners.",
-      "Own SEO and internal linking, social creative and the media kit for advertisers and partners.",
-      "Manage relationships with PR agencies. My rule for them: fast turnaround, facts and quotes left exactly as given.",
+      "Own SEO and internal linking, social creative and the media kit that sells the audience to advertisers and partners.",
+      "Manage relationships with PR agencies, with a promise of fast turnaround and quotes published exactly as given.",
     ],
     result: ["Relaunched with a new identity and a new site."],
   },
   {
     slug: "zdpm",
     brand: "Ziff Davis Performance Marketing",
-    headline: "Brand and website for a performance marketing business",
+    headline: "Defining the brand of a performance marketing business",
     role: "Marketing and Brand Strategy Lead",
     years: "2026 to present",
-    situation: "Ziff Davis Performance Marketing is a B2B performance marketing business.",
+    situation: "Ziff Davis Performance Marketing is a B2B performance marketing business that needed a brand and a website to match.",
     myRole: "Lead on brand and website work.",
     whatIDid: ["Leading the brand and website work.", "Wrote the company page content."],
     status: "In progress.",
@@ -202,17 +202,17 @@ export const caseStudies: CaseStudy[] = [
   {
     slug: "techdogs",
     brand: "TechDogs",
-    headline: "A 100K-subscriber interview channel and a new division",
+    headline: "A 100K-subscriber video channel and a division built from scratch",
     role: "Lead, Media Relations and Partnerships",
     years: "2024 to 2026",
-    situation: "TechDogs is a B2B technology media company.",
+    situation: "TechDogs is a B2B technology media company. It had no thought leadership or video business to sell.",
     myRole:
       "Lead, Media Relations and Partnerships. Co-host and producer of the Discover Dialogues interview series.",
     whatIDid: [
       "Launched the Thought Leadership and Video Marketing division.",
       "Co-hosted and produced Discover Dialogues, with guests from SAP, Juniper Networks, Intuit, Finastra and Miro.",
       "Built relationships with PR agencies and in-house communications teams to book guests.",
-      "Started and owned the sales process for the division.",
+      "Built and owned the sales process that took the division to market.",
       "Trained and mentored the team.",
     ],
     result: [
@@ -223,7 +223,7 @@ export const caseStudies: CaseStudy[] = [
   {
     slug: "ondot-media",
     brand: "Ondot Media",
-    headline: "Both sides of the table at a B2B tech publisher",
+    headline: "Learning the B2B buyer from both sides of the table",
     role: "Tech Journalist, then Media Sales Specialist",
     years: "2022 to 2024",
     situation:
@@ -234,7 +234,7 @@ export const caseStudies: CaseStudy[] = [
       "In sales: sold content syndication, thought leadership and advertising packages to B2B technology vendors, through a sales process I started and owned.",
     ],
     tookFromIt:
-      "I have been the editor who receives the pitch and the seller who has to close. I write marketing for both.",
+      "I have been the editor who receives the pitch and the seller who has to close. My marketing is built to land with both.",
   },
 ];
 
@@ -260,41 +260,41 @@ export const interviews = {
     ],
   },
   taught: {
-    heading: "What hosting taught me",
-    statement: "An interview is market research with the record button on.",
-    text: "Every episode put me in a room with a buyer of enterprise technology. I heard what they worry about and how they decide. I market to those same people now.",
+    heading: "Buyer insight, on the record",
+    statement: "Every interview was market research with the record button on.",
+    text: "Every episode put me in a room with a buyer of enterprise technology. I heard what they worry about and how they decide. I build brands for those same people now.",
   },
   cta: { heading: "Booking a host or a guest?", link: { label: "Say hello", href: "/contact/" } } as Cta,
 };
 
 export const about = {
   title: "About",
-  headline: "Marketer, editor, interviewer.",
+  headline: "A brand builder with a media background.",
   story: {
     heading: "The story",
     paragraphs: [
       "I started in marketing at a menswear label in Pune. I moved into B2B technology as a writer, then into tech media as a journalist, a media seller, and a podcast host and producer.",
-      "That mix is why I run marketing the way I do. I have written the story, sold the space and interviewed the buyer. Now I build the brand.",
-      "Today I run marketing for four B2B technology brands. I report to a Senior Vice President, present to the Managing Director, and work with external vendors for design and build.",
+      "That mix is my edge. I have written the story, sold the space and interviewed the buyer. Now I build the brand and take it to market.",
+      "Today I lead marketing for four B2B technology brands. I report to a Senior Vice President, present to the Managing Director, and work with external vendors for design and build.",
     ],
   },
   howIWork: {
     heading: "How I work",
     items: [
       {
-        title: "Story before channel.",
+        title: "Positioning before channel.",
         text: "If I cannot say why a buyer should care in one sentence, the channel plan can wait.",
       },
       {
-        title: "Facts as given.",
-        text: "An editor's habit. Quotes, figures and claims go out exactly as they came in.",
+        title: "Claims that hold up.",
+        text: "Every quote, figure and claim I put out can be checked. Credibility is a brand asset.",
       },
       {
-        title: "Fewer things, finished.",
-        text: "One marketer across four brands has to choose. I pick what matters and ship it.",
+        title: "Focus over volume.",
+        text: "One marketer across four brands has to choose. I back the bets that move the business and ship them.",
       },
       {
-        title: "Close to the money.",
+        title: "Close to revenue.",
         text: "I have owned a marketing budget in every role, and I have built sales processes from scratch.",
       },
     ],
@@ -332,14 +332,14 @@ export const about = {
 
 export const contact = {
   title: "Contact",
-  headline: "Say hello.",
+  headline: "Let's talk brand and growth.",
   intro: "The fastest way to reach me is LinkedIn.",
   link: { label: "Message me on LinkedIn", href: site.linkedin },
   line: "Based in Pune, India. Working on brands with a North America focus.",
   reasons: {
     heading: "Good reasons to write",
     items: [
-      { title: "You are hiring", text: "A marketing leader for a B2B technology brand" },
+      { title: "You are hiring", text: "A brand and growth leader for a B2B technology company" },
       { title: "You are booking", text: "A panel, a podcast or a conference session" },
       { title: "You are comparing notes", text: "On running several brands with a small team" },
       { title: "You are pitching", text: "A contributed article or an executive Q&A" },
@@ -349,7 +349,7 @@ export const contact = {
 
 export const notFound = {
   label: "404",
-  headline: "This page missed its deadline.",
+  headline: "This page did not make the launch.",
   link: { label: "Back to the work", href: "/" },
 };
 
