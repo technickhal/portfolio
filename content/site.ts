@@ -100,7 +100,7 @@ export const work = {
       { title: "Ondot Media", meta: "Journalism, then media sales", slug: "ondot-media" },
       { title: "Kings Research", meta: "Senior Content Writer · 2024" },
       { title: "Technology Counter", meta: "Content Writer · 2020 to 2022" },
-      { title: "Votre Bespoke", meta: "Marketing, content and social · 2016 to 2020" },
+      { title: "Votre Bespoke, Black & White, Neha Mhaske Couture", meta: "Studio and Marketing Manager · 2016 to 2020" },
     ] as WorkItem[],
   },
   cta: { heading: "Want the strategy behind one of these?", link: { label: "Let's talk", href: "/contact/" } } as Cta,
@@ -311,7 +311,7 @@ export const about = {
           ["Kings Research", "Senior Content Writer", "2024"],
           ["Ondot Media", "Tech Journalist, then Media Sales Specialist", "2022 to 2024"],
           ["Technology Counter", "Content Writer", "2020 to 2022"],
-          ["Votre Bespoke", "Marketing", "2016 to 2020"],
+          ["Votre Bespoke, Black & White, Neha Mhaske Couture", "Studio and Marketing Manager", "2016 to 2020"],
         ],
       },
       {
