@@ -1248,3 +1248,97 @@ html.motion [data-reveal].is-in {
     transition: none !important;
   }
 }
+
+/* Home: rotating episodes */
+.carousel {
+  display: grid;
+  gap: 1.5rem;
+  padding: clamp(1.5rem, 4vw, 3rem);
+  border: 1px solid var(--line);
+  border-radius: 1.5rem;
+  background: var(--surface);
+}
+
+.carousel__stage {
+  display: grid;
+}
+
+.carousel__slide {
+  grid-area: 1 / 1;
+  display: grid;
+  gap: 0.6rem;
+  align-content: start;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(0.5rem);
+  transition: opacity 0.6s var(--ease), transform 0.6s var(--ease), visibility 0s linear 0.6s;
+}
+
+.carousel__slide[data-active] {
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+  transition: opacity 0.6s var(--ease), transform 0.6s var(--ease), visibility 0s;
+}
+
+.carousel__name {
+  font-family: var(--font-jakarta), system-ui, sans-serif;
+  font-weight: 600;
+  font-size: var(--fs-sub);
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+}
+
+.carousel__controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.carousel__btn {
+  display: inline-grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.carousel__btn:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.carousel__dots {
+  display: flex;
+  gap: 0.25rem;
+  margin-left: auto;
+  list-style: none;
+  padding: 0;
+}
+
+.carousel__dot {
+  width: 1.5rem;
+  height: 2.75rem;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  position: relative;
+}
+
+.carousel__dot::after {
+  content: "";
+  position: absolute;
+  inset: 50% 0.4rem auto;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--line-strong);
+}
+
+.carousel__dot[aria-current="true"]::after {
+  background: var(--accent);
+}
