@@ -1,6 +1,7 @@
 import { ClosingCta, Figures, Section, Statement, TextLink, WorkList } from "@/components/Blocks";
 import { Hero } from "@/components/Hero";
-import { home } from "@/content/site";
+import { EpisodeCarousel } from "@/components/EpisodeCarousel";
+import { home, interviews } from "@/content/site";
 
 export default function HomePage() {
   return (
@@ -22,6 +23,11 @@ export default function HomePage() {
       <Section heading={home.featured.heading} intro={home.featured.intro} id="featured-work">
         <WorkList items={home.featured.items} />
         <TextLink href={home.featured.link.href}>{home.featured.link.label}</TextLink>
+      </Section>
+
+      <Section heading={home.podcasts.heading} intro={home.podcasts.intro} id="podcasts">
+        <EpisodeCarousel items={interviews.episodes.items} labels={home.podcasts} />
+        <TextLink href={home.podcasts.link.href}>{home.podcasts.link.label}</TextLink>
       </Section>
 
       <Section heading={home.editor.heading} id="editor">

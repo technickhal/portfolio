@@ -5,9 +5,9 @@
 
 export const site = {
   name: "Nikhil Sonawane",
-  title: "Nikhil Sonawane · B2B brand and growth leader",
+  title: "Nikhil Sonawane · Brand and growth marketing leader",
   description:
-    "B2B brand and growth leader. I take technology brands to market: positioning, launch, go-to-market and the audience behind the pipeline. Currently leading four brands in the Ziff Davis group.",
+    "Brand and growth marketing leader across B2B and B2C. I take brands to market and build the demand behind them: positioning, launch, go-to-market, lead and demand generation. Currently leading four B2B technology brands in the Ziff Davis group.",
   titleSuffix: " · Nikhil Sonawane",
   linkedin: "https://www.linkedin.com/in/nikhil-sonawane-91857b196/",
   copyright: "© 2026 Nikhil Sonawane",
@@ -27,19 +27,19 @@ export type WorkItem = { title: string; meta: string; slug?: string };
 export const home = {
   hero: {
     kicker: "Est. 2016 · Pune, India",
-    headline: "I build B2B technology brands and take them to market.",
+    headline: "I build brands and the demand behind them.",
     credentials: [
       "Marketing and Brand Strategy Lead, Ziff Davis group",
       "Editor-in-Chief, ReadITQuik",
-      "Previously TechDogs, Ondot Media",
+      "Previously TechDogs, Ondot Media, Votre Bespoke",
     ],
-    brandTypes: ["SaaS help desk", "Premium events", "Enterprise tech media", "Performance marketing"],
-    footnote: "Ten years building brands and the audiences they sell to.",
+    brandTypes: ["SaaS help desk", "Premium events", "Enterprise tech media", "Performance marketing", "Fashion retail"],
+    footnote: "Ten years building brands and pipeline, B2B and B2C.",
   },
   figures: [
     { value: "4", label: "B2B technology brands led at once" },
     { value: "100K+", label: "YouTube subscribers built at TechDogs" },
-    { value: "10", label: "years building brands and audiences" },
+    { value: "10", label: "years building brands, B2B and B2C" },
   ] as Figure[],
   whatIDo: {
     heading: "Where I move the needle",
@@ -54,7 +54,7 @@ export const home = {
       },
       {
         title: "Build demand.",
-        text: "Earned media, SEO and AEO, customer advocacy and content that build the audience sales sells to.",
+        text: "Lead and demand generation, earned media, SEO and AEO, and content that build pipeline for sales.",
       },
     ],
   },
@@ -68,20 +68,31 @@ export const home = {
     ] as WorkItem[],
     link: { label: "All work", href: "/work/" },
   },
+  podcasts: {
+    heading: "Discover Dialogues",
+    intro: "The interview series I co-hosted, produced and sold at TechDogs, with leaders who buy and build enterprise technology.",
+    link: { label: "All interviews", href: "/interviews/" },
+    label: "Selected episodes",
+    previous: "Previous episode",
+    next: "Next episode",
+    pause: "Pause rotation",
+    play: "Play rotation",
+    goTo: "Show episode",
+  },
   editor: {
     heading: "Why buyers listen",
-    statement: "I know how technology buyers decide, because I spent four years in the room with them.",
-    text: "As a journalist, a media seller and a podcast host in B2B tech media, I heard what buyers worry about and watched what made them act. Every brand I build starts from that.",
+    statement: "I have sold to consumers at an exhibition stand and to enterprise vendors on a sales call.",
+    text: "I started by building a fashion brand from scratch, then spent four years in B2B tech media as a journalist, a media seller and a podcast host. I know what makes a buyer act, and every brand I build starts from that.",
     link: { label: "More about me", href: "/about/" },
   },
-  cta: { heading: "Need someone to take your brand to market?", link: { label: "Let's talk", href: "/contact/" } } as Cta,
+  cta: { heading: "Hiring for brand and growth?", link: { label: "Let's talk", href: "/contact/" } } as Cta,
 };
 
 export const work = {
   title: "Work",
   headline: "Brands built from the brief up.",
   intro:
-    "Ten years, one thread: building brands and the audiences they sell to. The first four are the brands I lead today. The rest are the roles that built the playbook.",
+    "Ten years, one thread: building brands and the pipeline behind them, in B2B and B2C. The first four are the brands I lead today. The rest are the roles that built the playbook.",
   current: {
     heading: "Brands I lead (2026 to present)",
     intro: "Four B2B technology brands. I own positioning, go-to-market, content, SEO and PR, from first brief to launch.",
@@ -94,13 +105,13 @@ export const work = {
   },
   earlier: {
     heading: "Earlier work (2016 to 2026)",
-    intro: "Four years in B2B tech media on the editorial and sales side, and the content and marketing roles before that.",
+    intro: "Four years in B2B tech media on the editorial and sales side, and before that, a consumer fashion brand I built from scratch.",
     items: [
       { title: "TechDogs", meta: "Media · Interview series, new division", slug: "techdogs" },
       { title: "Ondot Media", meta: "Journalism, then media sales", slug: "ondot-media" },
       { title: "Kings Research", meta: "Senior Content Writer · 2024" },
       { title: "Technology Counter", meta: "Content Writer · 2020 to 2022" },
-      { title: "Votre Bespoke, Black & White, Neha Mhaske Couture", meta: "Studio and Marketing Manager · 2016 to 2020" },
+      { title: "Votre Bespoke, Black & White, Neha Mhaske Couture", meta: "B2C fashion · Built the brand from scratch · 2016 to 2020" },
     ] as WorkItem[],
   },
   cta: { heading: "Want the strategy behind one of these?", link: { label: "Let's talk", href: "/contact/" } } as Cta,
@@ -202,20 +213,22 @@ export const caseStudies: CaseStudy[] = [
   {
     slug: "techdogs",
     brand: "TechDogs",
-    headline: "A 100K-subscriber video channel and a division built from scratch",
+    headline: "A video division built from scratch, from ICP to pipeline",
     role: "Lead, Media Relations and Partnerships",
     years: "2024 to 2026",
-    situation: "TechDogs is a B2B technology media company. It had no thought leadership or video business to sell.",
+    situation: "TechDogs is a B2B technology media company. It had no video production department and no thought leadership business to sell.",
     myRole:
       "Lead, Media Relations and Partnerships. Co-host and producer of the Discover Dialogues interview series.",
     whatIDid: [
+      "Started the video production department and ran it end to end: identifying the ICP, coordinating production and delivering every finished piece.",
       "Launched the Thought Leadership and Video Marketing division.",
-      "Co-hosted and produced Discover Dialogues, with guests from SAP, Juniper Networks, Intuit, Finastra and Miro.",
+      "Co-hosted, produced and sold Discover Dialogues, with guests from SAP, Juniper Networks, Intuit, Finastra and Miro.",
       "Built relationships with PR agencies and in-house communications teams to book guests.",
       "Built and owned the sales process that took the division to market.",
       "Trained and mentored the team.",
     ],
     result: [
+      "Built a sales pipeline of USD 12K to 15K per quarter for the division.",
       "The YouTube channel passed 100K subscribers and earned the Silver Play Button.",
       "One interview passed 100,000 views.",
     ],
@@ -233,6 +246,7 @@ export const caseStudies: CaseStudy[] = [
       "As a journalist: set the content strategy for all six publications and ran executive Q&As, video and audio interviews.",
       "In sales: sold content syndication, thought leadership and advertising packages to B2B technology vendors, through a sales process I started and owned.",
     ],
+    result: ["Generated a sales pipeline of USD 10K to 12K per quarter."],
     tookFromIt:
       "I have been the editor who receives the pitch and the seller who has to close. My marketing is built to land with both.",
   },
@@ -269,12 +283,12 @@ export const interviews = {
 
 export const about = {
   title: "About",
-  headline: "A brand builder with a media background.",
+  headline: "A brand builder across B2B and B2C.",
   story: {
     heading: "The story",
     paragraphs: [
-      "I started in marketing at a menswear label in Pune. I moved into B2B technology as a writer, then into tech media as a journalist, a media seller, and a podcast host and producer.",
-      "That mix is my edge. I have written the story, sold the space and interviewed the buyer. Now I build the brand and take it to market.",
+      "I started in B2C, building a fashion brand from scratch: menswear, womenswear, bespoke corporate and retail clothing. I made the lookbooks, worked with models, ran social media, showcased at exhibitions, generated the sales leads and managed a pipeline of INR 3 to 5 lakh a month. Then I moved into B2B technology as a writer, and into tech media as a journalist, a media seller, and a podcast host and producer.",
+      "That mix is my edge. I have sold to consumers and to enterprise vendors, written the story, sold the space and interviewed the buyer. Now I build the brand and the demand behind it.",
       "Today I lead marketing for four B2B technology brands. I report to a Senior Vice President, present to the Managing Director, and work with external vendors for design and build.",
     ],
   },
@@ -290,8 +304,8 @@ export const about = {
         text: "Every quote, figure and claim I put out can be checked. Credibility is a brand asset.",
       },
       {
-        title: "Focus over volume.",
-        text: "One marketer across four brands has to choose. I back the bets that move the business and ship them.",
+        title: "Fit the process, then improve it.",
+        text: "I have worked alongside product teams, sales teams, design vendors and leadership across six companies. I learn how a team ships before I change anything.",
       },
       {
         title: "Close to revenue.",
@@ -339,9 +353,9 @@ export const contact = {
   reasons: {
     heading: "Good reasons to write",
     items: [
-      { title: "You are hiring", text: "A brand and growth leader for a B2B technology company" },
+      { title: "You are hiring", text: "A brand and growth leader who can slot into your team and your process, B2B or B2C" },
       { title: "You are booking", text: "A panel, a podcast or a conference session" },
-      { title: "You are comparing notes", text: "On running several brands with a small team" },
+      { title: "You have a launch coming", text: "And need a senior marketer for a launch or a relaunch, full-time or on contract" },
       { title: "You are pitching", text: "A contributed article or an executive Q&A" },
     ],
   },
