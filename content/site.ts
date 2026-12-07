@@ -38,7 +38,7 @@ export const home = {
   },
   figures: [
     { value: "4", label: "B2B technology brands led at once" },
-    { value: "100K+", label: "YouTube subscribers built at TechDogs" },
+    { value: "150K+", label: "YouTube subscribers built at TechDogs" },
     { value: "10", label: "years building brands, B2B and B2C" },
   ] as Figure[],
   whatIDo: {
@@ -213,7 +213,7 @@ export const caseStudies: CaseStudy[] = [
   {
     slug: "techdogs",
     brand: "TechDogs",
-    headline: "A video division built from scratch, from ICP to pipeline",
+    headline: "Building a video division from scratch and scaling it past 150K subscribers",
     role: "Lead, Media Relations and Partnerships",
     years: "2024 to 2026",
     situation: "TechDogs is a B2B technology media company. It had no video production department and no thought leadership business to sell.",
@@ -229,7 +229,7 @@ export const caseStudies: CaseStudy[] = [
     ],
     result: [
       "Built a sales pipeline of USD 12K to 15K per quarter for the division.",
-      "The YouTube channel passed 100K subscribers and earned the Silver Play Button.",
+      "Scaled the YouTube channel past 150K subscribers. It earned the Silver Play Button along the way.",
       "One interview passed 100,000 views.",
     ],
   },
@@ -258,7 +258,7 @@ export const interviews = {
   intro:
     "At TechDogs I co-hosted and produced Discover Dialogues, an interview series with senior technology leaders. These are the episodes I would start with.",
   figures: [
-    { value: "100K+", label: "subscribers on the channel" },
+    { value: "150K+", label: "subscribers on the channel" },
     { value: "100,000+", label: "views on a single interview" },
     { value: "5", label: "episodes to start with" },
   ] as Figure[],
@@ -288,6 +288,7 @@ export const about = {
     heading: "The story",
     paragraphs: [
       "I started in B2C, building a fashion brand from scratch: menswear, womenswear, bespoke corporate and retail clothing. I made the lookbooks, worked with models, ran social media, showcased at exhibitions, generated the sales leads and managed a pipeline of INR 3 to 5 lakh a month. Then I moved into B2B technology as a writer, and into tech media as a journalist, a media seller, and a podcast host and producer.",
+      "Through agency partners, I have also worked on lead and demand generation for enterprise SaaS vendors including SAP, Microsoft and Google.",
       "That mix is my edge. I have sold to consumers and to enterprise vendors, written the story, sold the space and interviewed the buyer. Now I build the brand and the demand behind it.",
       "Today I lead marketing for four B2B technology brands. I report to a Senior Vice President, present to the Managing Director, and work with external vendors for design and build.",
     ],
@@ -332,7 +333,7 @@ export const about = {
         heading: "Education",
         rows: [
           ["DY Patil University", "Executive MBA, Marketing", "2026 to 2028"],
-          ["Indira School of Communication", "BA, Communication and Media Studies", "2016"],
+          ["Sikkim Manipal University", "BA, Journalism & Mass Communication", "2016"],
         ],
       },
       {
